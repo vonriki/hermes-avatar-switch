@@ -1,0 +1,5 @@
+# Check every minute (fallback safety net)
+*/1 * * * * /usr/bin/python3 /path/to/hermes-avatar-switch/avatar_switch.py >> ~/.hermes/logs/avatar_switch.log 2>&1
+
+# Start 2-second watcher on reboot (real-time switching)
+@reboot /usr/bin/python3 /path/to/hermes-avatar-switch/avatar_switch.py --watch 2 >> ~/.hermes/logs/avatar_switch.log 2>&1

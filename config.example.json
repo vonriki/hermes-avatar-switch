@@ -1,0 +1,17 @@
+{
+  "hermes_home": "~/.hermes",
+  "frames_dir": "~/.hermes/avatar_frames",
+  "auto_discover_profiles": true,
+  "create_assets_dir": false,
+  "interval_sec": 2.0,
+  "standby_ttl_sec": 3600,
+  "swarm_enabled": true,
+  "swarm_working_stale_sec": 900,
+  "swarm_queued_stale_sec": 300,
+  "fallback": {
+    "thinking": ["working", "standby", "daily"],
+    "working": ["standby", "daily"],
+    "standby": ["daily"],
+    "long_idle": ["standby", "daily"]
+  }
+}

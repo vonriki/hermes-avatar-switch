@@ -1,0 +1,12 @@
+[Unit]
+Description=Hermes Avatar Switch Watcher
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /path/to/hermes-avatar-switch/avatar_switch.py --watch 2
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

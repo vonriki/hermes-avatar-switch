@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local config & runtime state
+config.json
+.current.json
+.switch.lock
+*.switching
+*.tmp
+*.log
+
+# Custom avatar frames (keep your own character packs local)
+avatar_frames/
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webm
+
+# Backups / OS
+*.bak*
+.DS_Store
